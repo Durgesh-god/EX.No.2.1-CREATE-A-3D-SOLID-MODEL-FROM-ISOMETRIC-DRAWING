@@ -64,7 +64,8 @@ rectangle at the top plane by creating it after a plane of distance of
 30mm both. Then after it click the finish sketch and EXTRUDE the 
 RECTANGLE of 10mm and finish the sketch.
 
-<img width="445" height="457" alt="Screenshot 2026-12-09 105052" src="https://github.com/user-attachments/assets/4c4eba18-b944-4c45-bfb0-a0f8da4065ff" />
+<img width="770" height="637" alt="Screenshot 2026-12-11 085629" src="https://github.com/user-attachments/assets/1d5c3515-5ea5-4cca-a602-a5112dbaf262" />
+
 
 12.​ Then, use the CHAMFER option in the MODIFY option, to slice the 
 front view of the RECTANGLE using TWO DISTANCE or ONE 
@@ -72,7 +73,8 @@ DISTANCE AND ANGLE and slice it into a degree of 45.
 
 13.​ At last select the FINISH SKETCH and select the drawing file.
 
-<img width="335" height="112" alt="Screenshot 2026-12-11 083248" src="https://github.com/user-attachments/assets/91c732e8-5086-46bf-8635-56ede52b7843" />
+
+<img width="335" height="112" alt="Screenshot 2026-12-11 083248" src="https://github.com/user-attachments/assets/91c732e8-5086-46bf-8635-56ede52b7843" />-
 
 
 
